@@ -1,0 +1,7 @@
+praw
+requests
+pandas
+streamlit
+plotly
+vaderSentiment
+nltk
