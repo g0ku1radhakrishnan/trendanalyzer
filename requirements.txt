@@ -1,0 +1,10 @@
+streamlit
+plotly
+pandas
+requests
+numpy
+nltk
+vaderSentiment
+scikit-learn
+sqlalchemy
+praw
