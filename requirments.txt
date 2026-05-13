@@ -5,3 +5,5 @@ streamlit
 plotly
 vaderSentiment
 nltk
+scikit-learn
+sqlalchemy
